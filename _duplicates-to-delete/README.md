@@ -1,3 +1,0 @@
-# Duplicate / Relocated Folder Set Aside for Deletion
-
-- `Uni-problam/` — These introductory DIU CIS115 C lab programs were moved into [`University-DIU-/1st-Semester-Summer-2026/CIS115-Structured-Programming/Lab-Basics`](https://github.com/muhsinulmuin/University-DIU-/tree/main/1st-Semester-Summer-2026/CIS115-Structured-Programming/Lab-Basics). You can safely delete `_duplicates-to-delete/` once verified.
